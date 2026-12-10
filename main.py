@@ -1,4 +1,4 @@
-"""Shortest Path Blitz: exact single-source shortest paths.
+"""Shortest Path Blitz: exact single-source shortest path answers.
 
 Reads the only file in /input (<id>.in): N M Q, then M directed
 edges u v w, then Q queries s t. Writes one answer per query to
@@ -6,7 +6,7 @@ edges u v w, then Q queries s t. Writes one answer per query to
 source and each group is answered with one Dijkstra run that stops
 as soon as every target in the group is settled.
 """
-import os
+import os  # standard library only
 from heapq import heappush, heappop
 
 
