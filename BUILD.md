@@ -5,3 +5,4 @@
 - Method: Dijkstra per distinct query source, early stop once every target for that source is settled; adjacency as parallel lists, heapq frontier.
 - Local sample verified twice, byte-identical output; deterministic, no network.
 - README carries the three make.fun badges for Mahgal/u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6.
+- Entry validation rechecked locally before submission (two runs, byte-identical).
